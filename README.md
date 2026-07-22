@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Prateek 👋
 
-<!--
-**prateektuteja/prateektuteja** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Analytics Engineer | BI & Data Engineering — dbt · SQL · Python · Data Modeling
 
-Here are some ideas to get you started:
+- 🔭 8 years building analytics/BI systems — currently Senior BI Engineer, previously at Wayfair
+- 🧱 Deep background in dimensional modeling, data pipelines, and Airflow/Redshift-based production workflows
+- 🌱 Currently deepening hands-on dbt — building a full staging → intermediate → marts pipeline with tests, docs, and CI/CD
+- 📫 Reach me on [LinkedIn](https://linkedin.com/in/prateek-tuteja)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Tech I work with
+`dbt` · `SQL` · `Python` · `Redshift` · `Airflow` · `Git/GitHub Actions`
+
+### 📌 Featured project
+_Coming soon — an end-to-end dbt project (staging → intermediate → marts) on a public dataset, with dbt tests, dbt docs, and a GitHub Actions CI pipeline running tests on every PR._
+
+---
+
+<sub>Also home to `DABI_FinalProject`, from my Data Architecture Design & BI coursework at Northeastern.</sub>
