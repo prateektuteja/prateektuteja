@@ -4,16 +4,20 @@ Analytics Engineer | BI & Data Engineering — dbt · SQL · Python · Data Mode
 
 - 🔭 8 years building analytics/BI systems — currently Senior BI Engineer, previously at Wayfair
 - 🧱 Deep background in dimensional modeling, data pipelines, and Airflow/Redshift-based production workflows
-- 🌱 Currently deepening hands-on dbt — building a full staging → intermediate → marts pipeline with tests, docs, and CI/CD
+- 📊 Build the reporting layer too — Tableau and Metabase, from semantic modeling through to the dashboards decision-makers actually use
+- 🤖 Building AI agents on MCP servers for day-to-day workflows in my current role — getting decision-makers straight to an answer instead of a dashboard
+- ✅ Shipped a full dbt-core project — staging → intermediate → marts, 81 tests, full docs, GitHub Actions CI/CD, cross-platform proof on BigQuery, and Airflow orchestration (see Featured project below)
 - 📫 Reach me on [LinkedIn](https://linkedin.com/in/prateek-tuteja)
 
 ---
 
 ### Tech I work with
-`dbt` · `SQL` · `Python` · `Redshift` · `Airflow` · `Git/GitHub Actions`
+`dbt` · `SQL` · `Python` · `Redshift` · `Airflow` · `Git/GitHub Actions` · `BigQuery` · `Tableau` · `Metabase` · `MCP / AI agents`
 
 ### 📌 Featured project
-_Coming soon — an end-to-end dbt project (staging → intermediate → marts) on a public dataset, with dbt tests, dbt docs, and a GitHub Actions CI pipeline running tests on every PR._
+**[AE Analytics Portfolio](https://github.com/prateektuteja/ae-analytics-portfolio)** — an end-to-end dbt-core project on the Olist e-commerce dataset. Nine raw tables through a staging → intermediate → marts pipeline, resolving a real grain-mismatch problem into a galaxy schema (two fact tables, three conformed dimensions). Backed by 81 tests across schema and singular test types, full column-level docs, and a GitHub Actions CI workflow gating every PR. Also proven portable to dbt Cloud + BigQuery, and orchestrated with a scheduled Airflow DAG.
+
+![dbt CI](https://github.com/prateektuteja/ae-analytics-portfolio/actions/workflows/dbt-ci.yml/badge.svg)
 
 ---
 
